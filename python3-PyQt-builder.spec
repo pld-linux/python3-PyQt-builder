@@ -2,15 +2,15 @@
 Summary:	The PEP 517 compliant PyQt build system
 Summary(pl.UTF-8):	System budowania PyQt zgodny z PEP 517
 Name:		python3-PyQt-builder
-Version:	1.19.1
+Version:	1.21.0
 Release:	1
 License:	BSD
 #Source0Download: https://pypi.org/simple/PyQt-builder
 Source0:	https://files.pythonhosted.org/packages/source/P/PyQt-builder/%{pypi_name}-%{version}.tar.gz
-# Source0-md5:	17e3748d53cbf6f07484b0eec27a020e
+# Source0-md5:	4c77f7c38edcd50cc32c3b66f3fb4168
 URL:		https://www.riverbankcomputing.com/software/pyqt/
 BuildRequires:	python3-build
-BuildRequires:	python3-devel >= 1:3.8
+BuildRequires:	python3-devel >= 1:3.10
 BuildRequires:	python3-installer
 BuildRequires:	python3-setuptools >= 1:77
 BuildRequires:	python3-setuptools_scm >= 8
